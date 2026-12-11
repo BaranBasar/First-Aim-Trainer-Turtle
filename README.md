@@ -18,7 +18,7 @@ A customizable FPS-style Aim Trainer game built with Python's built-in `turtle` 
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone (https://github.com/BaranBasar/First-Aim-Trainer-Turtle)
    ```
 2. Navigate to the project folder and run `main.py`:
    ```bash
