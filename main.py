@@ -24,7 +24,6 @@ wn.setup(width=800, height=600)
 wn.tracer(0)
 
 def ask_number(prompt, default, minval, maxval):
-    """Pop-up açar. İptal edilirse çökmek yerine varsayılan değeri döndürür."""
     value = wn.numinput("Settings", prompt, default=default, minval=minval, maxval=maxval)
     wn.listen()
     if value is None:
